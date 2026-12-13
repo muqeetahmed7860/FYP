@@ -1,0 +1,13 @@
+recording_id,cohort,scenario,speaker_code,local_audio,approved_words,expected_intent,expected_transactions,spoken_amounts,spoken_methods,reviewer_code,consent_status,review_status
+FEN01,English,Completed cash expense with amount,,,,,,,,,pending,blank
+FEN02,English,Multi-event command with two distinct amounts,,,,,,,,,pending,blank
+FEN03,English,Definite cancellation with no financial movement,,,,,,,,,pending,blank
+FEN04,English,Genuine event with a missing method,,,,,,,,,pending,blank
+FUR01,Urdu,Completed expense with explicit paisa,,,,,,,,,pending,blank
+FUR02,Urdu,Completed income with an explicit lakh amount,,,,,,,,,pending,blank
+FUR03,Urdu,Planned transaction with no current effect,,,,,,,,,pending,blank
+FUR04,Urdu,Completed documented payment with a missing amount,,,,,,,,,pending,blank
+FMI01,Mixed,Completed card expense with an English amount phrase,,,,,,,,,pending,blank
+FMI02,Mixed,Two completed clauses with different methods,,,,,,,,,pending,blank
+FMI03,Mixed,Failed payment with explicit negation,,,,,,,,,pending,blank
+FMI04,Mixed,Uncertain occurrence with a named payment method,,,,,,,,,pending,blank
